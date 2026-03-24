@@ -1,0 +1,2 @@
+touch is used for create folder.
+nano is used for create a file.
